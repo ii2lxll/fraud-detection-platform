@@ -16,3 +16,4 @@ SQLAlchemy==2.1.6
 typing_extensions==4.16.0
 tzdata==2026.6
 xgboost==3.4.1
+streamlit==1.68.0
