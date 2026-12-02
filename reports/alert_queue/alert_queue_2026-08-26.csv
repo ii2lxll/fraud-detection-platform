@@ -1,0 +1,12 @@
+alert_rank,txn_id,txn_timestamp,customer_key,account_key,txn_type,amount,fraud_score,reason_1,reason_2,reason_3
+1,TXN000435637,2026-08-26 05:43:47,2220,3242,TRANSFER_OUT,445.24,1000,Device never seen on this customer's account,3 other transactions in the hour before,Amount is 2.6x the customer's average
+2,TXN000435633,2026-08-26 05:38:10,2220,3242,TRANSFER_OUT,706.98,1000,Device never seen on this customer's account,2 other transactions in the hour before,Amount is 4.2x the customer's average
+3,TXN000435623,2026-08-26 05:29:03,2220,3242,TRANSFER_OUT,1049.59,998,Device never seen on this customer's account,Amount is 6.6x the customer's average,1 other transaction in the hour before
+4,TXN000435606,2026-08-26 05:17:29,2220,3242,TRANSFER_OUT,1613.84,995,Device never seen on this customer's account,Amount is 10.9x the customer's average,Takes 40% of the account balance
+5,TXN000440433,2026-08-26 21:57:45,2925,4298,CARD_PURCHASE,664.48,986,4 other transactions in the hour before,Merchant in the high-risk tier,First payment to this merchant
+6,TXN000440352,2026-08-26 21:38:12,2925,4298,CARD_PURCHASE,1478.13,964,3 other transactions in the hour before,Merchant in the high-risk tier,First payment to this merchant
+7,TXN000438678,2026-08-26 16:24:53,1329,1958,CARD_PURCHASE,571.46,904,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant
+8,TXN000439064,2026-08-26 17:41:45,1329,1958,CARD_PURCHASE,972.46,768,Merchant in the high-risk tier,Amount is 6.3x the customer's average,First payment to this merchant
+9,TXN000438948,2026-08-26 17:23:09,1329,1958,CARD_PURCHASE,978.99,765,Merchant in the high-risk tier,Amount is 6.6x the customer's average,First payment to this merchant
+10,TXN000440519,2026-08-26 22:30:38,2925,4298,CARD_PURCHASE,531.29,492,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant
+11,TXN000440532,2026-08-26 22:37:30,2925,4298,CARD_PURCHASE,1002.77,354,3 other transactions in the hour before,Merchant in the high-risk tier,Foreign high-risk merchant

@@ -1,0 +1,12 @@
+alert_rank,txn_id,txn_timestamp,customer_key,account_key,txn_type,amount,fraud_score,reason_1,reason_2,reason_3
+1,TXN000443736,2026-08-27 15:07:55,261,386,CARD_PURCHASE,444.75,162,Merchant in the high-risk tier,First payment to this merchant,Amount is 4.7x the customer's average
+2,TXN000445608,2026-08-27 20:59:03,2490,3646,TRANSFER_OUT,3135.14,106,Amount is 19.0x the customer's average,1 other transaction in the hour before,Takes 69% of the account balance
+3,TXN000444965,2026-08-27 19:00:20,619,906,CARD_PURCHASE,90.11,66,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant
+4,TXN000441496,2026-08-27 08:42:23,473,691,CARD_PURCHASE,168.82,51,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant
+5,TXN000441133,2026-08-27 07:13:34,314,460,CARD_PURCHASE,179.51,32,Merchant in the high-risk tier,Foreign high-risk merchant,1 other transaction in the hour before
+6,TXN000445582,2026-08-27 20:52:56,2958,4346,CARD_PURCHASE,271.57,32,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant
+7,TXN000441174,2026-08-27 07:24:43,2768,4059,TRANSFER_OUT,2576.89,30,Amount is 31.8x the customer's average,Takes 86% of the account balance,
+8,TXN000445857,2026-08-27 22:10:18,227,337,TRANSFER_OUT,1281.48,25,Amount is 12.2x the customer's average,1 other transaction in the hour before,Takes 44% of the account balance
+9,TXN000443522,2026-08-27 14:26:00,2307,3366,CARD_PURCHASE,152.1,21,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant
+10,TXN000441492,2026-08-27 08:42:09,2231,3260,TRANSFER_OUT,262.28,20,2 other transactions in the hour before,Amount is 4.2x the customer's average,
+11,TXN000442453,2026-08-27 11:39:39,2038,2979,TRANSFER_OUT,329.76,20,2 other transactions in the hour before,Amount is 3.1x the customer's average,Customer aged 65 or over (a group often targeted by scams)

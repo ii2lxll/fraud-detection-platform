@@ -58,7 +58,8 @@ Status key: ☐ not started · ◐ in progress · ☑ done
 
 ## Phase 7: Operations
 - ◐ Orchestration: one-command simulation runner done; Prefect for the daily pipeline later
-- ☐ Batch scoring and daily prioritised alert queue
+- ☑ Batch scoring and daily prioritised alert queue: the approved SAS champion scores each day (after a check that it still matches the data), top 11 alerts per day with reasons, one CSV per day; no fraud label in the queue
+- ☐ Score floor for quiet days: skip alerts whose expected loss (probability x amount) is below the $25 review cost
 - ☐ Monitoring: performance tracking and PSI drift
 - ☐ Automated weekly monitoring report
 - ☐ Champion / challenger model comparison

@@ -1,0 +1,12 @@
+alert_rank,txn_id,txn_timestamp,customer_key,account_key,txn_type,amount,fraud_score,reason_1,reason_2,reason_3
+1,TXN000446092,2026-08-28 01:39:06,821,1202,TRANSFER_OUT,560.48,1000,Device never seen on this customer's account,4 other transactions in the hour before,Amount is 3.1x the customer's average
+2,TXN000446080,2026-08-28 01:15:30,821,1202,TRANSFER_OUT,2809.03,1000,Device never seen on this customer's account,Amount is 18.1x the customer's average,2 other transactions in the hour before
+3,TXN000446085,2026-08-28 01:28:04,821,1202,TRANSFER_OUT,933.55,1000,Device never seen on this customer's account,3 other transactions in the hour before,Amount is 5.4x the customer's average
+4,TXN000446078,2026-08-28 01:11:41,821,1202,TRANSFER_OUT,3127.01,1000,Device never seen on this customer's account,Amount is 23.3x the customer's average,1 other transaction in the hour before
+5,TXN000446074,2026-08-28 01:08:06,821,1202,TRANSFER_OUT,3306.15,999,Device never seen on this customer's account,Amount is 29.7x the customer's average,Takes 30% of the account balance
+6,TXN000448701,2026-08-28 13:56:58,184,275,CARD_PURCHASE,174.72,369,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant
+7,TXN000449301,2026-08-28 16:03:51,66,93,TRANSFER_OUT,1467.32,49,Amount is 13.7x the customer's average,1 other transaction in the hour before,Takes 47% of the account balance
+8,TXN000448071,2026-08-28 12:17:23,989,1455,CARD_PURCHASE,235.59,36,Merchant in the high-risk tier,First payment to this merchant,1 other transaction in the hour before
+9,TXN000449329,2026-08-28 16:10:46,2548,3737,CARD_PURCHASE,93.09,26,Merchant in the high-risk tier,First payment to this merchant,1 other transaction in the hour before
+10,TXN000446171,2026-08-28 04:11:32,1264,1855,CARD_PURCHASE,55.25,22,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant
+11,TXN000446519,2026-08-28 07:24:42,375,551,TRANSFER_OUT,3059.51,20,Amount is 29.2x the customer's average,Takes 49% of the account balance,First transfer to this payee

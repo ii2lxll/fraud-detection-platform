@@ -1,0 +1,12 @@
+alert_rank,txn_id,txn_timestamp,customer_key,account_key,txn_type,amount,fraud_score,reason_1,reason_2,reason_3
+1,TXN000420739,2026-08-23 14:07:00,1157,1699,CARD_PURCHASE,6.11,224,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant
+2,TXN000419791,2026-08-23 11:13:34,7,10,CARD_PURCHASE,291.11,111,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant
+3,TXN000422042,2026-08-23 19:15:19,849,1241,CARD_PURCHASE,131.0,96,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant
+4,TXN000420244,2026-08-23 12:36:47,35,51,CARD_PURCHASE,129.76,55,Merchant in the high-risk tier,First payment to this merchant,1 other transaction in the hour before
+5,TXN000421922,2026-08-23 18:46:58,1984,2907,CARD_PURCHASE,5.51,16,Merchant in the high-risk tier,2 other transactions in the hour before,Foreign high-risk merchant
+6,TXN000421234,2026-08-23 16:08:22,1271,1865,CARD_PURCHASE,77.75,14,Merchant in the high-risk tier,First payment to this merchant,1 other transaction in the hour before
+7,TXN000421119,2026-08-23 15:40:34,420,615,CARD_PURCHASE,60.59,14,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant
+8,TXN000422176,2026-08-23 19:42:56,371,545,TRANSFER_OUT,133.97,13,2 other transactions in the hour before,Amount is 2.3x the customer's average,Customer aged 65 or over (a group often targeted by scams)
+9,TXN000422650,2026-08-23 21:32:45,678,994,CARD_PURCHASE,110.7,12,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant
+10,TXN000420367,2026-08-23 12:57:08,2900,4258,CARD_PURCHASE,11.09,12,Merchant in the high-risk tier,2 other transactions in the hour before,Foreign high-risk merchant
+11,TXN000419355,2026-08-23 09:36:51,1658,2447,CARD_PURCHASE,80.92,11,Merchant in the high-risk tier,First payment to this merchant,1 other transaction in the hour before
