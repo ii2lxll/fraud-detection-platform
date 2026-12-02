@@ -1,5 +1,6 @@
 # Fraud Detection & Risk Analytics Platform
 
+[![tests](https://github.com/ii2lxll/fraud-detection-platform/actions/workflows/tests.yml/badge.svg)](https://github.com/ii2lxll/fraud-detection-platform/actions/workflows/tests.yml)
 [![Live demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://fraud-detection-platform-nwsc3phnsff8cnfdmrzxdt.streamlit.app/)
 
 **[Open the live investigator app](https://fraud-detection-platform-nwsc3phnsff8cnfdmrzxdt.streamlit.app/)**: the daily alert queue with a reason for every alert, and the model results. No installation needed; all data is synthetic.
@@ -94,7 +95,7 @@ SAS OnDemand for Academics (DATA step, PROC SQL, PROC LOGISTIC) · Python (panda
 
 - All settings in one config file ([`config/config.yaml`](config/config.yaml)); secrets in `.env`, never committed
 - Structured logging throughout
-- **143 automated tests**, including integration tests that run the pipeline against throwaway PostgreSQL databases and compare the cleaned data with the original truth
+- **158 automated tests**, run by GitHub Actions on every push, including integration tests that run the pipeline against throwaway PostgreSQL databases and compare the cleaned data with the original truth
 - Fully reproducible: the same seed produces identical data on any machine
 
 ## Project structure
@@ -130,6 +131,7 @@ pytest                            # run the test suite
 ## Documentation
 
 - [Business case](docs/business_case.md): the problem, objectives, success metrics and constraints
+- [Model card](docs/model_card.md): what the champion model is for, its data, performance, limitations and monitoring
 - [Roadmap](docs/roadmap.md): all phases, with progress
 - [Data dictionary](docs/data_dictionary.md): every mart table and column
 - [Data quality report](reports/data_quality_report.md)

@@ -12,7 +12,7 @@ Status key: ☐ not started · ◐ in progress · ☑ done
 - ☑ Structured logging (no `print` in pipeline code)
 - ☑ Automated tests with `pytest`
 - ☐ Code formatting and linting with Ruff + pre-commit hooks
-- ☐ CI with GitHub Actions (tests run on every push)
+- ☑ CI with GitHub Actions (all tests, including the database tests, run on every push)
 - ☐ GitHub Projects board with issues per task
 
 ## Phase 2: Synthetic Source Systems (Faker)
@@ -68,5 +68,5 @@ Status key: ☐ not started · ◐ in progress · ☑ done
 - ☑ Streamlit investigator app (alert queue + explanations), [live on Streamlit Community Cloud](https://fraud-detection-platform-nwsc3phnsff8cnfdmrzxdt.streamlit.app/)
 - ☐ Tableau Public dashboard (executive + analyst views)
 - ☐ Business impact report ($ fraud prevented, analyst hours saved)
-- ☐ Model card
+- ☑ [Model card](model_card.md)
 - ☐ README with architecture diagram, results and screenshots
