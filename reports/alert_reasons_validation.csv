@@ -1,0 +1,221 @@
+alert_rank,txn_id,date_key,amount,fraud_score,fraud_label,reason_1,reason_2,reason_3,xgboost_reason_1
+1,TXN000301514,20260730,2678.42,1000,1,Device never seen on this customer's account,3 other transactions in the hour before,Amount is 3.7x the customer's average,Device never seen on this customer's account
+2,TXN000244524,20260720,12350.68,1000,1,Device never seen on this customer's account,2 other transactions in the hour before,Amount is 11.1x the customer's average,Device never seen on this customer's account
+3,TXN000239818,20260719,56.8,1000,1,Device never seen on this customer's account,4 other transactions in the hour before,Takes 66% of the account balance,Device never seen on this customer's account
+4,TXN000301417,20260730,13871.3,1000,1,Device never seen on this customer's account,Amount is 24.2x the customer's average,1 other transactions in the hour before,Device never seen on this customer's account
+5,TXN000297097,20260730,809.88,1000,1,Device never seen on this customer's account,2 other transactions in the hour before,Amount is 7.5x the customer's average,Device never seen on this customer's account
+6,TXN000297153,20260730,11705.88,1000,1,Device never seen on this customer's account,Amount is 20.9x the customer's average,1 other transactions in the hour before,Device never seen on this customer's account
+7,TXN000275765,20260726,58884.56,1000,1,Device never seen on this customer's account,Amount is 63.5x the customer's average,Takes 66% of the account balance,Device never seen on this customer's account
+8,TXN000244521,20260720,17574.65,1000,1,Device never seen on this customer's account,Amount is 19.5x the customer's average,1 other transactions in the hour before,Device never seen on this customer's account
+9,TXN000253558,20260721,773.72,1000,1,Device never seen on this customer's account,2 other transactions in the hour before,Amount is 4.3x the customer's average,Device never seen on this customer's account
+10,TXN000244513,20260720,48071.18,1000,1,Device never seen on this customer's account,Amount is 170.9x the customer's average,Takes 52% of the account balance,Device never seen on this customer's account
+11,TXN000267756,20260725,51.17,1000,1,Device never seen on this customer's account,3 other transactions in the hour before,Takes 57% of the account balance,Device never seen on this customer's account
+12,TXN000212410,20260713,1268.04,1000,1,4 other transactions in the hour before,Merchant in the high-risk tier,Amount is 14.1x the customer's average,4 other transactions in the hour before
+13,TXN000266357,20260724,240.95,1000,1,Device never seen on this customer's account,2 other transactions in the hour before,Amount is 4.0x the customer's average,Device never seen on this customer's account
+14,TXN000275780,20260726,7387.89,1000,1,Device never seen on this customer's account,2 other transactions in the hour before,Amount is 4.6x the customer's average,Device never seen on this customer's account
+15,TXN000267746,20260725,187.5,999,1,Device never seen on this customer's account,2 other transactions in the hour before,Amount is 2.2x the customer's average,Device never seen on this customer's account
+16,TXN000297084,20260730,2568.48,999,1,Device never seen on this customer's account,Amount is 33.4x the customer's average,Takes 59% of the account balance,Device never seen on this customer's account
+17,TXN000258919,20260723,103.61,999,1,Device never seen on this customer's account,3 other transactions in the hour before,Takes 43% of the account balance,Device never seen on this customer's account
+18,TXN000208764,20260712,357.36,999,1,Device never seen on this customer's account,3 other transactions in the hour before,Takes 45% of the account balance,Device never seen on this customer's account
+19,TXN000239813,20260719,192.3,999,1,Device never seen on this customer's account,3 other transactions in the hour before,Takes 69% of the account balance,Device never seen on this customer's account
+20,TXN000301494,20260730,2104.41,999,1,Device never seen on this customer's account,2 other transactions in the hour before,Amount is 3.0x the customer's average,Device never seen on this customer's account
+21,TXN000291634,20260729,1395.24,999,1,Device never seen on this customer's account,Amount is 8.4x the customer's average,1 other transactions in the hour before,Device never seen on this customer's account
+22,TXN000301400,20260730,11887.08,999,1,Device never seen on this customer's account,Amount is 26.2x the customer's average,Takes 37% of the account balance,Device never seen on this customer's account
+23,TXN000244577,20260720,98.41,999,1,Device never seen on this customer's account,2 other transactions in the hour before,Amount is 1.5x the customer's average,Device never seen on this customer's account
+24,TXN000258905,20260723,328.63,999,1,Device never seen on this customer's account,2 other transactions in the hour before,Amount is 1.8x the customer's average,Device never seen on this customer's account
+25,TXN000266290,20260724,406.97,999,1,Device never seen on this customer's account,Amount is 7.2x the customer's average,1 other transactions in the hour before,Device never seen on this customer's account
+26,TXN000273704,20260725,1146.58,999,1,5 other transactions in the hour before,Merchant in the high-risk tier,First payment to this merchant,5 other transactions in the hour before
+27,TXN000253499,20260721,970.98,999,1,Device never seen on this customer's account,Amount is 5.8x the customer's average,1 other transactions in the hour before,Device never seen on this customer's account
+28,TXN000267742,20260725,399.58,999,1,Device never seen on this customer's account,Amount is 4.9x the customer's average,1 other transactions in the hour before,Device never seen on this customer's account
+29,TXN000244567,20260720,801.25,999,1,Device never seen on this customer's account,Amount is 14.9x the customer's average,Takes 61% of the account balance,Device never seen on this customer's account
+30,TXN000208710,20260712,1058.83,999,1,Device never seen on this customer's account,2 other transactions in the hour before,Amount is 1.5x the customer's average,Device never seen on this customer's account
+31,TXN000244571,20260720,270.41,998,1,Device never seen on this customer's account,Amount is 4.2x the customer's average,1 other transactions in the hour before,Device never seen on this customer's account
+32,TXN000275775,20260726,9419.92,998,1,Device never seen on this customer's account,Amount is 6.2x the customer's average,1 other transactions in the hour before,Device never seen on this customer's account
+33,TXN000297087,20260730,612.93,998,1,Device never seen on this customer's account,Amount is 5.9x the customer's average,1 other transactions in the hour before,Device never seen on this customer's account
+34,TXN000297142,20260730,9406.78,998,1,Device never seen on this customer's account,Amount is 19.0x the customer's average,Takes 32% of the account balance,Device never seen on this customer's account
+35,TXN000253465,20260721,1766.72,997,1,Device never seen on this customer's account,Amount is 12.5x the customer's average,Takes 41% of the account balance,Device never seen on this customer's account
+36,TXN000291622,20260729,2044.25,997,1,Device never seen on this customer's account,Amount is 15.0x the customer's average,Takes 41% of the account balance,Device never seen on this customer's account
+37,TXN000258895,20260723,730.55,997,1,Device never seen on this customer's account,Amount is 4.2x the customer's average,1 other transactions in the hour before,Device never seen on this customer's account
+38,TXN000267740,20260725,691.34,997,1,Device never seen on this customer's account,Amount is 9.7x the customer's average,Takes 51% of the account balance,Device never seen on this customer's account
+39,TXN000240177,20260719,792.45,995,1,3 other transactions in the hour before,Merchant in the high-risk tier,First payment to this merchant,3 other transactions in the hour before
+40,TXN000239803,20260719,336.49,995,1,Device never seen on this customer's account,2 other transactions in the hour before,Takes 55% of the account balance,Device never seen on this customer's account
+41,TXN000256132,20260722,542.03,994,0,3 other transactions in the hour before,Merchant in the high-risk tier,First payment to this merchant,3 other transactions in the hour before
+42,TXN000212531,20260713,104.06,990,1,6 other transactions in the hour before,Merchant in the high-risk tier,Foreign high-risk merchant,6 other transactions in the hour before
+43,TXN000266261,20260724,343.23,986,1,Device never seen on this customer's account,Amount is 6.4x the customer's average,Takes 30% of the account balance,Device never seen on this customer's account
+44,TXN000208685,20260712,826.58,981,1,Device never seen on this customer's account,1 other transactions in the hour before,Amount is 1.2x the customer's average,Device never seen on this customer's account
+45,TXN000291860,20260729,1494.4,979,1,Amount is 25.7x the customer's average,Merchant in the high-risk tier,2 other transactions in the hour before,2 other transactions in the hour before
+46,TXN000294832,20260729,1090.08,975,0,Merchant in the high-risk tier,Amount is 12.5x the customer's average,2 other transactions in the hour before,2 other transactions in the hour before
+47,TXN000208659,20260712,2546.53,975,1,Device never seen on this customer's account,Amount is 4.0x the customer's average,Takes 49% of the account balance,Device never seen on this customer's account
+48,TXN000242161,20260719,106.96,974,1,Device never seen on this customer's account,1 other transactions in the hour before,Takes 40% of the account balance,Device never seen on this customer's account
+49,TXN000242132,20260719,447.32,974,1,Device never seen on this customer's account,Amount is 3.5x the customer's average,Takes 63% of the account balance,Device never seen on this customer's account
+50,TXN000258888,20260723,659.86,972,1,Device never seen on this customer's account,Amount is 4.0x the customer's average,Takes 34% of the account balance,Device never seen on this customer's account
+51,TXN000239788,20260719,426.06,965,1,Device never seen on this customer's account,1 other transactions in the hour before,Takes 41% of the account balance,Device never seen on this customer's account
+52,TXN000240035,20260719,923.04,965,1,Merchant in the high-risk tier,2 other transactions in the hour before,Amount is 6.5x the customer's average,2 other transactions in the hour before
+53,TXN000225023,20260715,805.51,958,1,Merchant in the high-risk tier,Amount is 13.3x the customer's average,First payment to this merchant,Amount is 13.3x the customer's average
+54,TXN000294888,20260729,212.56,944,0,3 other transactions in the hour before,Merchant in the high-risk tier,First payment to this merchant,3 other transactions in the hour before
+55,TXN000212508,20260713,128.3,943,1,5 other transactions in the hour before,Merchant in the high-risk tier,Foreign high-risk merchant,5 other transactions in the hour before
+56,TXN000273589,20260725,1311.08,943,1,3 other transactions in the hour before,Merchant in the high-risk tier,Amount is 7.0x the customer's average,3 other transactions in the hour before
+57,TXN000273629,20260725,415.98,943,1,4 other transactions in the hour before,Merchant in the high-risk tier,First payment to this merchant,4 other transactions in the hour before
+58,TXN000252623,20260721,1495.84,934,1,Merchant in the high-risk tier,Amount is 13.4x the customer's average,First payment to this merchant,Amount is 13.4x the customer's average
+59,TXN000240136,20260719,635.25,930,1,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant,2 other transactions in the hour before
+60,TXN000302050,20260730,973.64,924,0,Merchant in the high-risk tier,2 other transactions in the hour before,Amount is 5.7x the customer's average,2 other transactions in the hour before
+61,TXN000291883,20260729,752.97,909,1,Merchant in the high-risk tier,2 other transactions in the hour before,Amount is 10.3x the customer's average,2 other transactions in the hour before
+62,TXN000302314,20260730,597.85,884,0,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant,2 other transactions in the hour before
+63,TXN000291838,20260729,547.55,866,1,Merchant in the high-risk tier,Amount is 10.3x the customer's average,First payment to this merchant,Amount is 10.3x the customer's average
+64,TXN000239903,20260719,757.83,856,0,3 other transactions in the hour before,Merchant in the high-risk tier,First payment to this merchant,3 other transactions in the hour before
+65,TXN000239777,20260719,783.04,854,1,Device never seen on this customer's account,Takes 43% of the account balance,Amount is 0.9x the customer's average,Device never seen on this customer's account
+66,TXN000302210,20260730,1197.21,845,0,3 other transactions in the hour before,Merchant in the high-risk tier,Amount is 6.2x the customer's average,3 other transactions in the hour before
+67,TXN000299112,20260730,851.74,829,0,Merchant in the high-risk tier,2 other transactions in the hour before,Amount is 10.8x the customer's average,2 other transactions in the hour before
+68,TXN000273283,20260725,557.02,826,1,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant,2 other transactions in the hour before
+69,TXN000302229,20260730,109.7,824,0,3 other transactions in the hour before,Merchant in the high-risk tier,First payment to this merchant,3 other transactions in the hour before
+70,TXN000211851,20260713,247.5,797,1,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant,2 other transactions in the hour before
+71,TXN000212343,20260713,246.81,764,1,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant,2 other transactions in the hour before
+72,TXN000249369,20260721,548.03,748,1,Merchant in the high-risk tier,Amount is 14.4x the customer's average,First payment to this merchant,Amount is 14.4x the customer's average
+73,TXN000302107,20260730,854.76,716,0,3 other transactions in the hour before,Merchant in the high-risk tier,Amount is 4.7x the customer's average,3 other transactions in the hour before
+74,TXN000302020,20260730,1171.36,713,0,Merchant in the high-risk tier,Amount is 7.5x the customer's average,First payment to this merchant,Amount is 7.5x the customer's average
+75,TXN000235060,20260718,28.38,695,1,Device never seen on this customer's account,Takes 64% of the account balance,First transfer to this payee,Device never seen on this customer's account
+76,TXN000299043,20260730,1371.29,678,0,Amount is 20.9x the customer's average,Merchant in the high-risk tier,First payment to this merchant,Amount is 20.9x the customer's average
+77,TXN000240180,20260719,1445.11,627,0,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant,2 other transactions in the hour before
+78,TXN000240094,20260719,1311.43,587,0,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant,2 other transactions in the hour before
+79,TXN000239985,20260719,1329.09,555,0,3 other transactions in the hour before,Merchant in the high-risk tier,First payment to this merchant,3 other transactions in the hour before
+80,TXN000251694,20260721,1204.38,538,1,Merchant in the high-risk tier,Amount is 15.1x the customer's average,First payment to this merchant,Amount is 15.1x the customer's average
+81,TXN000273585,20260725,808.81,473,1,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant,2 other transactions in the hour before
+82,TXN000295416,20260729,1416.06,470,0,Merchant in the high-risk tier,Amount is 14.2x the customer's average,First payment to this merchant,Amount is 14.2x the customer's average
+83,TXN000299721,20260730,911.77,466,0,Merchant in the high-risk tier,Amount is 10.5x the customer's average,First payment to this merchant,Amount is 10.5x the customer's average
+84,TXN000273395,20260725,740.38,460,1,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant,2 other transactions in the hour before
+85,TXN000239934,20260719,958.07,458,0,3 other transactions in the hour before,Merchant in the high-risk tier,First payment to this merchant,3 other transactions in the hour before
+86,TXN000263622,20260724,134.02,444,0,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant,2 other transactions in the hour before
+87,TXN000273459,20260725,656.84,395,1,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant,2 other transactions in the hour before
+88,TXN000212333,20260713,878.0,370,1,Merchant in the high-risk tier,Amount is 12.3x the customer's average,First payment to this merchant,Amount is 12.3x the customer's average
+89,TXN000229755,20260716,71.38,321,0,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant,2 other transactions in the hour before
+90,TXN000274539,20260725,11580.41,311,0,Amount is 23.7x the customer's average,2 other transactions in the hour before,Takes 10% of the account balance,Amount is 23.7x the customer's average
+91,TXN000253912,20260721,8826.06,264,0,Amount is 29.1x the customer's average,1 other transactions in the hour before,Takes 84% of the account balance,Amount is 29.1x the customer's average
+92,TXN000220622,20260715,18.63,262,0,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant,2 other transactions in the hour before
+93,TXN000225141,20260715,358.19,255,0,Merchant in the high-risk tier,Amount is 6.6x the customer's average,First payment to this merchant,Merchant in the high-risk tier
+94,TXN000290040,20260728,24026.54,250,0,Amount is 49.7x the customer's average,1 other transactions in the hour before,Takes 27% of the account balance,Amount is 49.7x the customer's average
+95,TXN000221250,20260715,961.83,249,1,Merchant in the high-risk tier,First payment to this merchant,Amount is 4.6x the customer's average,Foreign high-risk merchant
+96,TXN000236375,20260718,378.83,243,0,Merchant in the high-risk tier,Amount is 8.1x the customer's average,First payment to this merchant,Amount is 8.1x the customer's average
+97,TXN000208542,20260712,555.85,242,0,3 other transactions in the hour before,Merchant in the high-risk tier,Amount is 4.0x the customer's average,3 other transactions in the hour before
+98,TXN000292716,20260729,303.24,241,1,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+99,TXN000289890,20260728,24716.62,241,0,Amount is 179.8x the customer's average,1 other transactions in the hour before,Takes 22% of the account balance,Amount is 179.8x the customer's average
+100,TXN000228440,20260716,111.98,231,0,3 other transactions in the hour before,Merchant in the high-risk tier,First payment to this merchant,3 other transactions in the hour before
+101,TXN000302026,20260730,193.8,218,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+102,TXN000232315,20260717,852.43,198,0,3 other transactions in the hour before,Merchant in the high-risk tier,Foreign high-risk merchant,3 other transactions in the hour before
+103,TXN000293997,20260729,251.17,187,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+104,TXN000224865,20260715,501.81,186,1,Merchant in the high-risk tier,Amount is 9.2x the customer's average,Foreign high-risk merchant,Amount is 9.2x the customer's average
+105,TXN000207700,20260712,2641.8,183,0,Merchant in the high-risk tier,Amount is 6.8x the customer's average,First payment to this merchant,Amount is 6.8x the customer's average
+106,TXN000243741,20260719,757.03,172,1,Merchant in the high-risk tier,First payment to this merchant,Amount is 4.3x the customer's average,Merchant in the high-risk tier
+107,TXN000253276,20260721,322.15,154,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+108,TXN000239862,20260719,1348.72,153,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+109,TXN000277434,20260726,57.96,150,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+110,TXN000252314,20260721,526.89,139,1,Merchant in the high-risk tier,First payment to this merchant,Amount is 4.9x the customer's average,Foreign high-risk merchant
+111,TXN000231795,20260717,1287.02,139,1,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+112,TXN000261910,20260723,309.63,135,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+113,TXN000219297,20260714,650.87,133,0,Merchant in the high-risk tier,Amount is 13.0x the customer's average,First payment to this merchant,Amount is 13.0x the customer's average
+114,TXN000296892,20260729,13376.61,130,0,Amount is 25.2x the customer's average,1 other transactions in the hour before,Takes 84% of the account balance,Amount is 25.2x the customer's average
+115,TXN000282664,20260727,208.9,126,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+116,TXN000293784,20260729,478.7,111,0,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant,2 other transactions in the hour before
+117,TXN000219570,20260714,3239.95,107,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+118,TXN000301341,20260730,154.64,106,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+119,TXN000220952,20260715,172.09,104,1,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+120,TXN000296125,20260729,511.52,102,0,Merchant in the high-risk tier,First payment to this merchant,Amount is 4.5x the customer's average,Merchant in the high-risk tier
+121,TXN000222021,20260715,43.52,94,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Merchant in the high-risk tier
+122,TXN000208576,20260712,32.29,93,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Merchant in the high-risk tier
+123,TXN000238893,20260718,252.68,92,0,Merchant in the high-risk tier,2 other transactions in the hour before,Foreign high-risk merchant,2 other transactions in the hour before
+124,TXN000272271,20260725,58.38,91,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Merchant in the high-risk tier
+125,TXN000273175,20260725,1191.73,88,1,Merchant in the high-risk tier,Amount is 8.3x the customer's average,Foreign high-risk merchant,Amount is 8.3x the customer's average
+126,TXN000231820,20260717,854.85,87,1,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant,2 other transactions in the hour before
+127,TXN000215555,20260714,898.84,84,0,2 other transactions in the hour before,Amount is 6.9x the customer's average,Customer aged 65 or over (a group often targeted by scams),2 other transactions in the hour before
+128,TXN000234358,20260717,9258.13,82,0,Amount is 27.5x the customer's average,1 other transactions in the hour before,Takes 22% of the account balance,Amount is 27.5x the customer's average
+129,TXN000205652,20260712,15285.42,82,0,Amount is 18.3x the customer's average,1 other transactions in the hour before,Takes 91% of the account balance,Amount is 18.3x the customer's average
+130,TXN000267620,20260725,43657.14,82,0,Amount is 53.4x the customer's average,Takes 45% of the account balance,Customer aged 65 or over (a group often targeted by scams),Amount is 53.4x the customer's average
+131,TXN000219248,20260714,35.13,78,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+132,TXN000225757,20260716,191.03,78,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+133,TXN000214815,20260713,38.03,76,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+134,TXN000277323,20260726,56421.13,76,0,Amount is 467.4x the customer's average,Takes 84% of the account balance,First transfer to this payee,Amount is 467.4x the customer's average
+135,TXN000289439,20260728,90.05,76,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Merchant in the high-risk tier
+136,TXN000250697,20260721,576.94,75,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+137,TXN000261046,20260723,90.15,75,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Merchant in the high-risk tier
+138,TXN000226787,20260716,40.38,75,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Merchant in the high-risk tier
+139,TXN000228204,20260716,402.55,74,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+140,TXN000246044,20260720,98.16,74,0,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant,2 other transactions in the hour before
+141,TXN000205626,20260712,193.21,74,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Merchant in the high-risk tier
+142,TXN000209789,20260712,173.02,73,0,Merchant in the high-risk tier,First payment to this merchant,1 other transactions in the hour before,Merchant in the high-risk tier
+143,TXN000298424,20260730,157.48,72,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+144,TXN000249452,20260721,1160.72,71,1,Merchant in the high-risk tier,First payment to this merchant,Amount is 3.7x the customer's average,Merchant in the high-risk tier
+145,TXN000252041,20260721,1010.94,71,1,Merchant in the high-risk tier,Amount is 10.7x the customer's average,First payment to this merchant,Amount is 10.7x the customer's average
+146,TXN000238975,20260718,9872.84,71,0,Amount is 20.9x the customer's average,1 other transactions in the hour before,Takes 54% of the account balance,Amount is 20.9x the customer's average
+147,TXN000252873,20260721,1925.96,67,1,2 other transactions in the hour before,Amount is 4.9x the customer's average,Takes 39% of the account balance,2 other transactions in the hour before
+148,TXN000294468,20260729,2902.99,67,0,Amount is 19.0x the customer's average,1 other transactions in the hour before,Customer aged 65 or over (a group often targeted by scams),Amount is 19.0x the customer's average
+149,TXN000298986,20260730,3723.34,66,0,Amount is 18.1x the customer's average,1 other transactions in the hour before,Customer aged 65 or over (a group often targeted by scams),Amount is 18.1x the customer's average
+150,TXN000204186,20260711,65.95,65,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Merchant in the high-risk tier
+151,TXN000202970,20260711,703.19,64,0,Merchant in the high-risk tier,Amount is 4.8x the customer's average,Foreign high-risk merchant,Foreign high-risk merchant
+152,TXN000240008,20260719,327.65,63,1,Merchant in the high-risk tier,First payment to this merchant,1 other transactions in the hour before,Merchant in the high-risk tier
+153,TXN000274381,20260725,216.78,62,0,Merchant in the high-risk tier,2 other transactions in the hour before,Foreign high-risk merchant,2 other transactions in the hour before
+154,TXN000221839,20260715,29.67,61,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Merchant in the high-risk tier
+155,TXN000232433,20260717,274.5,58,0,3 other transactions in the hour before,Amount is 1.9x the customer's average,Takes 23% of the account balance,3 other transactions in the hour before
+156,TXN000252172,20260721,1271.59,58,0,3 other transactions in the hour before,Amount is 2.2x the customer's average,,3 other transactions in the hour before
+157,TXN000285398,20260727,436.67,56,0,2 other transactions in the hour before,Amount is 5.0x the customer's average,Customer aged 65 or over (a group often targeted by scams),2 other transactions in the hour before
+158,TXN000287902,20260728,26416.63,55,0,Amount is 50.4x the customer's average,Customer aged 65 or over (a group often targeted by scams),First transfer to this payee,Amount is 50.4x the customer's average
+159,TXN000219558,20260714,1389.33,55,0,Amount is 11.4x the customer's average,1 other transactions in the hour before,Takes 76% of the account balance,Amount is 11.4x the customer's average
+160,TXN000277337,20260726,43.48,55,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Merchant in the high-risk tier
+161,TXN000278752,20260726,31777.84,55,0,Amount is 56.1x the customer's average,Customer aged 65 or over (a group often targeted by scams),Takes 23% of the account balance,Amount is 56.1x the customer's average
+162,TXN000224345,20260715,541.11,53,0,Merchant in the high-risk tier,First payment to this merchant,1 other transactions in the hour before,Merchant in the high-risk tier
+163,TXN000201458,20260711,1711.81,53,0,Amount is 11.7x the customer's average,1 other transactions in the hour before,Takes 80% of the account balance,Amount is 11.7x the customer's average
+164,TXN000285715,20260727,320.78,52,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+165,TXN000204034,20260711,18.39,51,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Merchant in the high-risk tier
+166,TXN000206189,20260712,16.19,51,0,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant,2 other transactions in the hour before
+167,TXN000290407,20260728,916.42,51,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+168,TXN000289722,20260728,105.79,50,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Merchant in the high-risk tier
+169,TXN000256323,20260722,1247.05,50,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+170,TXN000298727,20260730,47.16,49,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Merchant in the high-risk tier
+171,TXN000270764,20260725,4385.34,47,0,Amount is 14.4x the customer's average,1 other transactions in the hour before,Customer aged 65 or over (a group often targeted by scams),Takes 35% of the account balance
+172,TXN000227938,20260716,15.79,47,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Merchant in the high-risk tier
+173,TXN000206001,20260712,100.28,47,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+174,TXN000230812,20260717,729.22,46,0,Merchant in the high-risk tier,First payment to this merchant,1 other transactions in the hour before,Merchant in the high-risk tier
+175,TXN000289633,20260728,817.18,46,0,Amount is 13.1x the customer's average,1 other transactions in the hour before,Takes 48% of the account balance,Amount is 13.1x the customer's average
+176,TXN000258533,20260722,30.43,46,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Merchant in the high-risk tier
+177,TXN000205112,20260712,657.83,46,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+178,TXN000276673,20260726,6855.09,46,0,Amount is 44.8x the customer's average,Takes 54% of the account balance,First transfer to this payee,Amount is 44.8x the customer's average
+179,TXN000295290,20260729,4662.37,44,0,Amount is 17.2x the customer's average,1 other transactions in the hour before,Takes 41% of the account balance,Amount is 17.2x the customer's average
+180,TXN000242720,20260719,79.8,44,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Merchant in the high-risk tier
+181,TXN000284166,20260727,265.42,44,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+182,TXN000270686,20260725,131.08,43,0,Merchant in the high-risk tier,First payment to this merchant,1 other transactions in the hour before,Merchant in the high-risk tier
+183,TXN000231706,20260717,26.84,43,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Merchant in the high-risk tier
+184,TXN000249074,20260720,664.02,43,0,2 other transactions in the hour before,Amount is 6.6x the customer's average,Takes 8% of the account balance,2 other transactions in the hour before
+185,TXN000288784,20260728,1739.43,42,0,Merchant in the high-risk tier,First payment to this merchant,1 other transactions in the hour before,Merchant in the high-risk tier
+186,TXN000240028,20260719,241.89,41,0,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant,2 other transactions in the hour before
+187,TXN000232240,20260717,20.26,40,0,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant,2 other transactions in the hour before
+188,TXN000282665,20260727,128.38,40,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+189,TXN000267375,20260724,2708.74,40,0,Amount is 14.8x the customer's average,1 other transactions in the hour before,Customer aged 65 or over (a group often targeted by scams),Amount is 14.8x the customer's average
+190,TXN000257415,20260722,438.74,40,0,2 other transactions in the hour before,Amount is 5.9x the customer's average,Takes 17% of the account balance,2 other transactions in the hour before
+191,TXN000297562,20260730,9.04,39,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Merchant in the high-risk tier
+192,TXN000254660,20260722,966.78,38,0,Amount is 12.5x the customer's average,1 other transactions in the hour before,Takes 39% of the account balance,Amount is 12.5x the customer's average
+193,TXN000218061,20260714,1439.38,38,0,Merchant in the high-risk tier,First payment to this merchant,1 other transactions in the hour before,Merchant in the high-risk tier
+194,TXN000203773,20260711,7057.07,38,0,Amount is 41.3x the customer's average,Takes 64% of the account balance,,Amount is 41.3x the customer's average
+195,TXN000218097,20260714,25.52,38,0,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant,2 other transactions in the hour before
+196,TXN000295594,20260729,855.09,38,0,Merchant in the high-risk tier,Amount is 7.4x the customer's average,First payment to this merchant,Amount is 7.4x the customer's average
+197,TXN000246243,20260720,136.18,37,0,Merchant in the high-risk tier,First payment to this merchant,1 other transactions in the hour before,Merchant in the high-risk tier
+198,TXN000238947,20260718,175.75,36,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+199,TXN000239881,20260719,141.49,36,0,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant,2 other transactions in the hour before
+200,TXN000225688,20260716,713.55,36,0,Merchant in the high-risk tier,First payment to this merchant,1 other transactions in the hour before,Merchant in the high-risk tier
+201,TXN000264445,20260724,2394.81,36,0,Amount is 17.6x the customer's average,1 other transactions in the hour before,Takes 17% of the account balance,Amount is 17.6x the customer's average
+202,TXN000213910,20260713,290.52,36,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+203,TXN000286247,20260728,2385.5,35,0,Amount is 38.0x the customer's average,Takes 54% of the account balance,First transfer to this payee,Amount is 38.0x the customer's average
+204,TXN000256385,20260722,2905.56,35,1,Amount is 44.1x the customer's average,Takes 32% of the account balance,First transfer to this payee,Amount is 44.1x the customer's average
+205,TXN000300564,20260730,4647.01,35,0,Amount is 12.9x the customer's average,1 other transactions in the hour before,Takes 52% of the account balance,Amount is 12.9x the customer's average
+206,TXN000259436,20260723,7.65,35,0,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant,2 other transactions in the hour before
+207,TXN000218223,20260714,413.64,34,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+208,TXN000227731,20260716,174.86,34,0,Merchant in the high-risk tier,First payment to this merchant,1 other transactions in the hour before,Merchant in the high-risk tier
+209,TXN000263938,20260724,20.12,34,0,Merchant in the high-risk tier,2 other transactions in the hour before,First payment to this merchant,2 other transactions in the hour before
+210,TXN000226568,20260716,431.41,34,0,2 other transactions in the hour before,Amount is 4.2x the customer's average,Customer aged 65 or over (a group often targeted by scams),2 other transactions in the hour before
+211,TXN000298272,20260730,297.19,34,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+212,TXN000299847,20260730,2800.59,34,0,Amount is 15.0x the customer's average,1 other transactions in the hour before,Takes 38% of the account balance,Amount is 15.0x the customer's average
+213,TXN000294371,20260729,77.35,34,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+214,TXN000213652,20260713,229.78,33,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+215,TXN000243879,20260719,72.94,33,0,Merchant in the high-risk tier,First payment to this merchant,Foreign high-risk merchant,Foreign high-risk merchant
+216,TXN000234203,20260717,231.28,32,0,Merchant in the high-risk tier,First payment to this merchant,Amount is 4.2x the customer's average,Merchant in the high-risk tier
+217,TXN000257100,20260722,1872.79,32,0,Amount is 12.6x the customer's average,1 other transactions in the hour before,Customer aged 65 or over (a group often targeted by scams),Amount is 12.6x the customer's average
+218,TXN000272349,20260725,7146.22,31,0,Amount is 15.3x the customer's average,1 other transactions in the hour before,Takes 29% of the account balance,Amount is 15.3x the customer's average
+219,TXN000258054,20260722,3154.62,31,0,Amount is 41.5x the customer's average,Takes 45% of the account balance,,Amount is 41.5x the customer's average
+220,TXN000220405,20260715,561.75,31,0,Merchant in the high-risk tier,First payment to this merchant,1 other transactions in the hour before,Merchant in the high-risk tier
