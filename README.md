@@ -83,8 +83,8 @@ Fraud labels and the list of planted data problems are kept in a separate ground
 
 ## Tech stack
 
-SAS OnDemand for Academics (DATA step, PROC SQL, PROC LOGISTIC) · Python (pandas, NumPy, Faker) · PostgreSQL 16 · Docker · SQLAlchemy + psycopg · pytest · Git
-*Coming next:* Pandera, scikit-learn, XGBoost, SHAP, NetworkX, Prefect, Streamlit, Tableau
+SAS OnDemand for Academics (DATA step, PROC SQL, PROC LOGISTIC) · Python (pandas, NumPy, Faker, XGBoost) · PostgreSQL 16 · Docker · SQLAlchemy + psycopg · pytest · Git
+*Coming next:* Pandera, scikit-learn, SHAP, NetworkX, Prefect, Streamlit, Tableau
 
 ## Engineering practices
 

@@ -11,6 +11,8 @@ pytest==9.2.0
 python-dateutil==4.0.0
 python-dotenv==1.2.4
 PyYAML==6.0.3
+scipy==1.18.1
 SQLAlchemy==2.1.6
 typing_extensions==4.16.0
 tzdata==2026.6
+xgboost==3.4.1

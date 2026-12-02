@@ -46,7 +46,7 @@ Status key: ☐ not started · ◐ in progress · ☑ done
 - ☑ Feature engineering in SAS: 18 point-in-time features (velocity, behaviour deviation, device/payee novelty, balance drain, login signals), validated by a parallel run against Python (all 18 match)
 - ☑ Rules-based baseline: 6 rules measured on mature labels, SAS and Python identical
 - ◐ SAS models: logistic regression with Firth's correction ☑ (out-of-time AUC 0.986; catches 80.6% of fraud at 25 alerts/day vs 71.3% for the rules at the same volume; SAS = Python); decision tree challenger ☑ (AUC 0.942, 78 vs 87 frauds at 25 alerts/day: rejected)
-- ☐ Python benchmark: XGBoost
+- ☑ Python benchmark: XGBoost (validation AUC 0.995 vs 0.986; 91 vs 87 frauds at 25 alerts/day, and 87 frauds at only 10 alerts/day; train-to-validation AUC drop only 0.004)
 - ◐ Time-based validation (no leakage) ☑, cost-based threshold selection ☐
 
 ## Phase 6: Advanced AI
