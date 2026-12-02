@@ -43,11 +43,11 @@ Status key: ☐ not started · ◐ in progress · ☑ done
 
 ## Phase 5: Analytics & Modelling (SAS core)
 - ☑ SAS import (explicit DATA steps + manifest check) and exploratory data analysis
-- ◐ Feature engineering in SAS: 18 point-in-time features (velocity, behaviour deviation, device/payee novelty, balance drain, login signals), validated by a parallel run against Python
-- ☐ Rules-based baseline
-- ☐ SAS models: logistic regression scorecard, gradient boosting / random forest
+- ☑ Feature engineering in SAS: 18 point-in-time features (velocity, behaviour deviation, device/payee novelty, balance drain, login signals), validated by a parallel run against Python (all 18 match)
+- ☑ Rules-based baseline: 6 rules measured on mature labels, SAS and Python identical
+- ◐ SAS models: logistic regression with Firth's correction ☑ (out-of-time AUC 0.986; catches 80.6% of fraud at 25 alerts/day vs 71.3% for the rules at the same volume; SAS = Python), gradient boosting / random forest next
 - ☐ Python benchmark: XGBoost
-- ☐ Time-based validation (no leakage), cost-based threshold selection
+- ◐ Time-based validation (no leakage) ☑, cost-based threshold selection ☐
 
 ## Phase 6: Advanced AI
 - ☐ **Explainable AI (SHAP):** per-transaction reason codes
