@@ -26,11 +26,18 @@
 
 
 /*---------------------------------------------------------------- 1. apply the rules
+  The rules are applied to ALL in-scope successful transactions and saved as
+  FRAUD.RULE_FLAGS, so later programs (05_logistic_model.sas) can compare models
+  with the rules on any period. They are then MEASURED on mature transactions only.
+
   A comparison with a missing value is simply false in SAS (e.g. device_known = 0
   when device_known is missing), so a rule never fires on missing information. */
-data work.rule_hits;
+data fraud.rule_flags
+        (keep=txn_id date_key amount fraud_label days_to_data_end
+              unknown_device_new_payee login_attack night_drain large_new_payee
+              risky_merchant_burst foreign_risky_spike any_rule);
     set fraud.txn_features;
-    where in_scope = 1 and status = 'SUCCESS' and days_to_data_end >= &maturity_days;
+    where in_scope = 1 and status = 'SUCCESS';
 
     is_transfer = (txn_type = 'TRANSFER_OUT');
     is_card     = (txn_type = 'CARD_PURCHASE');
@@ -51,6 +58,11 @@ data work.rule_hits;
 
     any_rule = (unknown_device_new_payee or login_attack or night_drain or
                 large_new_payee or risky_merchant_burst or foreign_risky_spike);
+run;
+
+data work.rule_hits;                             /* the mature evaluation population */
+    set fraud.rule_flags;
+    where days_to_data_end >= &maturity_days;
 run;
 
 proc sql;

@@ -60,12 +60,15 @@ def feature_table(export_dir: Path = EXPORT_DIR) -> pd.DataFrame:
     logins = pd.read_csv(export_dir / "fact_logins.csv", parse_dates=["event_timestamp"])
     dates = pd.read_csv(export_dir / "dim_date.csv", parse_dates=["calendar_date"])
     merchants = pd.read_csv(export_dir / "dim_merchant.csv")[["merchant_key", "risk_tier", "is_foreign"]]
+    customers = pd.read_csv(export_dir / "dim_customer.csv")[["customer_key", "age"]]
     features = build_features(tx, logins, dates)
     table = tx.merge(features, on="txn_id").merge(
         merchants.rename(columns={"risk_tier": "merchant_risk_tier", "is_foreign": "merchant_is_foreign"}),
-        on="merchant_key", how="left")
+        on="merchant_key", how="left").merge(customers, on="customer_key", how="left")
     table["in_scope"] = table["txn_type"].isin(["TRANSFER_OUT", "CARD_PURCHASE"]).astype(int)
-    table["days_to_data_end"] = (dates["calendar_date"].max() - table["txn_timestamp"].dt.normalize()).dt.days
+    txn_day = table["txn_timestamp"].dt.normalize()
+    table["days_to_data_end"] = (dates["calendar_date"].max() - txn_day).dt.days
+    table["day_number"] = (txn_day - dates["calendar_date"].min()).dt.days + 1      # 1 = first day of data
     return table
 
 
