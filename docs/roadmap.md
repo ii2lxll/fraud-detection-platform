@@ -38,16 +38,17 @@ Status key: ☐ not started · ◐ in progress · ☑ done
 - ☑ Layers: `raw` → `staging` → `mart`, each rebuilt in one transaction
 - ☑ Star schema: 3 facts (transactions, logins, fraud claims) + 4 dimensions; fraud labels from the bank's own claims; no PII
 - ☑ Data dictionary generated from the database (test fails if any column is undocumented)
-- ☑ Architecture Decision Records (4 so far)
+- ☑ Architecture Decision Records (5 so far)
 - ☑ SAS-ready CSV export with manifest
 
-## Phase 5: Analytics & Modelling (SAS core)
+## Phase 5: Analytics & Modelling (SAS core) ☑
 - ☑ SAS import (explicit DATA steps + manifest check) and exploratory data analysis
 - ☑ Feature engineering in SAS: 18 point-in-time features (velocity, behaviour deviation, device/payee novelty, balance drain, login signals), validated by a parallel run against Python (all 18 match)
 - ☑ Rules-based baseline: 6 rules measured on mature labels, SAS and Python identical
-- ◐ SAS models: logistic regression with Firth's correction ☑ (out-of-time AUC 0.986; catches 80.6% of fraud at 25 alerts/day vs 71.3% for the rules at the same volume; SAS = Python); decision tree challenger ☑ (AUC 0.942, 78 vs 87 frauds at 25 alerts/day: rejected)
+- ☑ SAS models: logistic regression with Firth's correction ☑ (out-of-time AUC 0.986; catches 80.6% of fraud at 25 alerts/day vs 71.3% for the rules at the same volume; SAS = Python); decision tree challenger ☑ (AUC 0.942, 78 vs 87 frauds at 25 alerts/day: rejected)
 - ☑ Python benchmark: XGBoost (validation AUC 0.995 vs 0.986; 91 vs 87 frauds at 25 alerts/day, and 87 frauds at only 10 alerts/day; train-to-validation AUC drop only 0.004)
-- ◐ Time-based validation (no leakage) ☑, cost-based threshold selection ☐
+- ☑ Time-based validation (no leakage) and model selection: bootstrap over validation days (XGBoost catches more in 95.6% of resamples, 95% interval 0 to +11 frauds: consistent but not confirmed) and cost-based alert volume ($25 per alert: net benefit peaks at 11 alerts/day, $214/day more than at 25)
+- ☑ Decision ([ADR 0005](adr/0005-champion-model-and-alert-volume.md)): logistic model stays champion, XGBoost is the challenger, the alert queue runs at 11 alerts per day
 
 ## Phase 6: Advanced AI
 - ☐ **Explainable AI (SHAP):** per-transaction reason codes

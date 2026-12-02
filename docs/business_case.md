@@ -3,8 +3,8 @@
 > **Note:** Northbridge Bank is a fictional retail bank. The project is country-neutral and all data is synthetic. No real customer data is used.
 
 **Author:** Abdullah Khaled Hasan Barabaa
-**Status:** Draft v1.1 (country-neutral)
-**Last updated:** 2026-11-02
+**Status:** Draft v1.2 (country-neutral)
+**Last updated:** 2026-12-02
 
 ---
 
@@ -85,6 +85,7 @@ Each daily delivery comes with a manifest file (row counts and checksums) so the
 - **Platform boundary:** SAS OnDemand runs in the cloud and cannot reach the local Postgres database, so curated tables are exported and uploaded to SAS. This is documented as an architecture decision.
 - **Privacy:** synthetic data only, designed in line with general data protection principles (such as GDPR). No real names, ID numbers or card numbers.
 - **Capacity:** the investigation team can review about 50 alerts per day.
+- **Investigation cost:** reviewing one alert is assumed to cost $25 (about 30 minutes of an analyst's time), and each fraud caught is assumed to save its full amount. These two figures are used to choose the alert volume with the highest net benefit (fraud value caught minus investigation cost).
 
 ## 9. Deliverables
 
