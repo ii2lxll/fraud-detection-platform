@@ -58,7 +58,8 @@ def check_additivity(name: str, base: float, contributions: pd.DataFrame, log_od
 def reason_text(feature: str, row: pd.Series) -> str:
     """Plain English for one input, using the transaction's own values where it helps."""
     if feature == "f_txns_1h":
-        return f"{int(row['txns_prev_1h'])} other transactions in the hour before"
+        n = int(row["txns_prev_1h"])
+        return f"{n} other transaction{'' if n == 1 else 's'} in the hour before"
     if feature == "f_log_amount_to_avg":
         return f"Amount is {row['amount_to_avg']:.1f}x the customer's average"
     if feature == "f_drain":

@@ -66,6 +66,11 @@ def test_reasons_use_the_transactions_own_values():
     assert codes["reason_3"] == "Takes 90% of the account balance"
 
 
+def test_one_transaction_is_singular():
+    raw = pd.Series({"txns_prev_1h": 1, "amount_to_avg": 1.0, "drain_ratio": 0.0})
+    assert e.reason_text("f_txns_1h", raw) == "1 other transaction in the hour before"
+
+
 def test_every_actionable_input_has_a_reason_text():
     raw = pd.Series({"txns_prev_1h": 1, "amount_to_avg": 2.0, "drain_ratio": 0.5})
     for feature in set(FEATURES) - e.NOT_A_REASON:

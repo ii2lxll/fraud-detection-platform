@@ -51,7 +51,7 @@ Status key: ☐ not started · ◐ in progress · ☑ done
 - ☑ Decision ([ADR 0005](adr/0005-champion-model-and-alert-volume.md)): logistic model stays champion, XGBoost is the challenger, the alert queue runs at 11 alerts per day
 
 ## Phase 6: Advanced AI
-- ☐ **Explainable AI (SHAP):** per-transaction reason codes
+- ☑ **Explainable AI (SHAP):** per-transaction reason codes for the champion (exact linear SHAP) and the challenger (XGBoost TreeSHAP), checked to add up to every score; top 3 actionable reasons per alert in plain English. Finding: unknown device is 46 of 46 fraud, while high-risk merchants cause 64% of false alerts
 - ☐ **Graph analytics (NetworkX):** mule network detection
 - ☐ **Unsupervised anomaly detection (Isolation Forest):** unknown fraud patterns
 - ☐ **LLM alert summaries (local model via Ollama):** plain-English case notes for investigators; the LLM explains, it never decides
