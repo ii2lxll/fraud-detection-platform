@@ -39,6 +39,10 @@
 /*---------------------------------------------------------------- 0. stop early if an input is missing
   Without this, a missing table makes every later step run on nothing and export empty files. */
 %macro require(table, program);
+    %if %sysfunc(libref(fraud)) ne 0 %then %do;
+        %put ERROR: The FRAUD library is not assigned. Run 00_setup.sas first (once per SAS session).;
+        %abort cancel;
+    %end;
     %if not %sysfunc(exist(&table)) %then %do;
         %put ERROR: &table does not exist. Run &program first, then run this program again.;
         %abort cancel;
@@ -84,6 +88,11 @@ run;
 title "Model samples";
 proc freq data=work.model_data;
     tables sample * fraud_label / norow nocol nopercent;
+run;
+
+/* keep the model data for the challenger models (06_tree_model.sas) */
+data fraud.model_data;
+    set work.model_data;
 run;
 
 

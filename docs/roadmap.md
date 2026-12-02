@@ -45,7 +45,7 @@ Status key: ☐ not started · ◐ in progress · ☑ done
 - ☑ SAS import (explicit DATA steps + manifest check) and exploratory data analysis
 - ☑ Feature engineering in SAS: 18 point-in-time features (velocity, behaviour deviation, device/payee novelty, balance drain, login signals), validated by a parallel run against Python (all 18 match)
 - ☑ Rules-based baseline: 6 rules measured on mature labels, SAS and Python identical
-- ◐ SAS models: logistic regression with Firth's correction ☑ (out-of-time AUC 0.986; catches 80.6% of fraud at 25 alerts/day vs 71.3% for the rules at the same volume; SAS = Python), gradient boosting / random forest next
+- ◐ SAS models: logistic regression with Firth's correction ☑ (out-of-time AUC 0.986; catches 80.6% of fraud at 25 alerts/day vs 71.3% for the rules at the same volume; SAS = Python); decision tree challenger ☑ (AUC 0.942, 78 vs 87 frauds at 25 alerts/day: rejected)
 - ☐ Python benchmark: XGBoost
 - ◐ Time-based validation (no leakage) ☑, cost-based threshold selection ☐
 

@@ -21,7 +21,8 @@ SAS OnDemand cannot connect to the project's PostgreSQL database, so the mart is
 | `02_eda.sas` | Exploratory analysis: device signal, merchant risk, timing, amounts, scam targeting, reporting delay, label maturity. Saves `reports/eda_report.pdf`. |
 | `03_features.sas` | Feature engineering: 18 point-in-time fraud features per transaction in `FRAUD.TXN_FEATURES`. Saves `reports/feature_report.pdf` and `reports/feature_totals_sas.csv`. |
 | `04_rules_baseline.sas` | Rules baseline: 6 fraud rules measured on transactions at least 30 days old (label maturity), against the business targets. Saves `reports/rules_baseline_report.pdf` and `reports/rules_results_sas.csv`, and keeps every rule flag in `FRAUD.RULE_FLAGS`. |
-| `05_logistic_model.sas` | Logistic regression with Firth's correction, trained on older data and judged out of time on the next 20 days, against the rules at the same alert volume and at 10 / 25 / 50 alerts per day. Saves `FRAUD.MODEL_SCORES` (probability and a 0–1000 score), `reports/model_report.pdf`, `reports/model_coefficients_sas.csv` and `reports/model_results_sas.csv`. |
+| `05_logistic_model.sas` | Logistic regression with Firth's correction, trained on older data and judged out of time on the next 20 days, against the rules at the same alert volume and at 10 / 25 / 50 alerts per day. Saves `FRAUD.MODEL_DATA` (the samples, reused by 06), `FRAUD.MODEL_SCORES` (probability and a 0–1000 score), `reports/model_report.pdf`, `reports/model_coefficients_sas.csv` and `reports/model_results_sas.csv`. |
+| `06_tree_model.sas` | Challenger: decision tree (PROC HPSPLIT) on the same samples and inputs, judged against the logistic model at 10 / 25 / 50 alerts per day. Saves `reports/tree_vs_logistic_sas.csv`. Result: the logistic model stays the champion. |
 
 ## Validating the features: the parallel run
 
