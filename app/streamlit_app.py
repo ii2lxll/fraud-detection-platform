@@ -102,7 +102,7 @@ with queue_tab:
             "alert_rank": st.column_config.NumberColumn("#", width="small"),
             "time": "Time",
             "txn_type": "Type",
-            "amount": st.column_config.NumberColumn("Amount", format="$%.2f"),
+            "amount": st.column_config.NumberColumn("Amount", format="dollar"),
             "fraud_score": st.column_config.ProgressColumn("Fraud score", min_value=0, max_value=1000, format="%d"),
             "main_signal": "Main signal",
             "decision": "Decision",

@@ -69,4 +69,4 @@ Status key: ☐ not started · ◐ in progress · ☑ done
 - ☐ Tableau Public dashboard (executive + analyst views)
 - ☐ Business impact report ($ fraud prevented, analyst hours saved)
 - ☑ [Model card](model_card.md)
-- ☐ README with architecture diagram, results and screenshots
+- ☑ README with architecture diagram, key results and screenshots
