@@ -1,0 +1,46 @@
+# Runs the full test suite on every push and pull request, including the database tests:
+# GitHub starts a throwaway PostgreSQL 16 for each run (the same version as docker-compose.yml).
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: fraud
+          POSTGRES_PASSWORD: ci_only_password      # a throwaway database: not a real secret
+          POSTGRES_DB: fraud_platform
+        ports:
+          - 5433:5432                              # same port as the local setup (.env.example)
+        options: >-
+          --health-cmd "pg_isready -U fraud -d fraud_platform"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+
+    env:                                           # what python/db.py reads (no .env file in CI)
+      POSTGRES_USER: fraud
+      POSTGRES_PASSWORD: ci_only_password
+      POSTGRES_DB: fraud_platform
+      POSTGRES_HOST: localhost
+      POSTGRES_PORT: 5433
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run the tests
+        run: python -m pytest -q -rs               # -rs lists any skipped test and why

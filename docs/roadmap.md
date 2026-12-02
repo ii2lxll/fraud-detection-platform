@@ -65,7 +65,7 @@ Status key: ☐ not started · ◐ in progress · ☑ done
 - ☐ Champion / challenger model comparison
 
 ## Phase 8: Delivery
-- ☐ Streamlit investigator app (alert queue + explanations)
+- ☑ Streamlit investigator app (alert queue + explanations), [live on Streamlit Community Cloud](https://fraud-detection-platform-nwsc3phnsff8cnfdmrzxdt.streamlit.app/)
 - ☐ Tableau Public dashboard (executive + analyst views)
 - ☐ Business impact report ($ fraud prevented, analyst hours saved)
 - ☐ Model card
