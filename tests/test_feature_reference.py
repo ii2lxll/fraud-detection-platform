@@ -51,7 +51,7 @@ def random_world():
         "device_known": rng.choice([0, 1, np.nan], m, p=[0.1, 0.8, 0.1]),
     })
     dates = pd.DataFrame({"date_key": sorted(tx["date_key"].unique())})
-    dates["is_weekend"] = pd.to_datetime(dates["date_key"].astype(str)).dt.dayofweek.ge(5).astype(int)
+    dates["is_weekend"] = pd.to_datetime(dates["date_key"].astype(str)).dt.day_of_week.ge(5).astype(int)
     return tx, logins, dates
 
 

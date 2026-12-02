@@ -1,0 +1,13 @@
+Variable,Estimate
+Intercept,-11.179339156614
+is_card,-5.53437178056124
+f_new_payee,0.14553751815847
+f_new_merchant,3.34244539410533
+f_unknown_device,11.0491881415956
+f_high_risk_merchant,5.70721247884688
+f_foreign_high_risk,2.14203076442373
+f_night,0.0424603006632
+f_log_amount_to_avg,1.93522670645899
+f_drain,1.0946956697079
+f_txns_1h,2.03682834866779
+f_senior,0.46464360072791

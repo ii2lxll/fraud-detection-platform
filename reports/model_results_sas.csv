@@ -1,0 +1,7 @@
+approach,alerts,fraud_caught,value
+rules (any_rule),500,77,
+model at rules volume,500,87,
+model at 10 alerts/day,200,82,
+model at 25 alerts/day,500,87,
+model at 50 alerts/day,1000,92,
+validation AUC,,,0.98613986815881
