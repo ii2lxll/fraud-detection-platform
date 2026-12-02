@@ -1,0 +1,4 @@
+# Only what the investigator app needs (Streamlit Community Cloud reads this file).
+# The full project uses ../requirements.txt
+streamlit==1.68.0
+pandas==3.1.0
