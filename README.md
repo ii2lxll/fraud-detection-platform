@@ -194,6 +194,7 @@ streamlit run app/streamlit_app.py
 ## Documentation
 
 - [Business case](docs/business_case.md): the problem, objectives, success metrics and constraints
+- [Skills, tools and terminology](docs/skills_and_tools.md): everything this project uses, and where to see it
 - [Model card](docs/model_card.md): what the champion model is for, its data, performance, limitations and monitoring
 - [Roadmap](docs/roadmap.md): all phases, with progress
 - [Data dictionary](docs/data_dictionary.md): every mart table and column
